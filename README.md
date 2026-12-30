@@ -90,7 +90,7 @@ Atualmente, aprofundo meus conhecimentos em desenvolvimento backend, engenharia 
 
 ## Projetos em destaque
 
-### [TechDesk](https://github.com/charles4souza/TechDesk)
+### [TechDesk](https://github.com/crasrd/TechDesk)
 
 <p align="justify">
 Sistema de gerenciamento de chamados técnicos corporativos desenvolvido em Java, com foco na modernização de sistemas legados, programação orientada a objetos, modularização, regras de negócio e tratamento de exceções.
@@ -101,10 +101,10 @@ Sistema de gerenciamento de chamados técnicos corporativos desenvolvido em Java
 ## Atividade no GitHub
 
 <p align="left">
-  <a href="https://github.com/charles4souza?tab=repositories">
+  <a href="https://github.com/crasrd?tab=repositories">
     <img src="https://img.shields.io/badge/Repositórios-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios">
   </a>
-  <a href="https://github.com/charles4souza">
+  <a href="https://github.com/crasrd">
     <img src="https://img.shields.io/badge/Contribuições-238636?style=for-the-badge&logo=github&logoColor=white" alt="Contribuições">
   </a>
 </p>
