@@ -1,7 +1,7 @@
 <h1 align="left">Charles Souza</h1>
 
 <p align="left">
-  Product Ops | Payment Systems | Computer Science | Social Sciences
+  Product Operations | Payment Systems | Computer Science | MSc in Social Sciences
 </p>
 
 <p align="left">
@@ -11,11 +11,10 @@
   <a href="https://wa.me/5521996017137">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp">
   </a>
-  <a href="https://busca-cv-lattes.cnpq.br/curriculo/4577377332856984">
-  <img src="https://img.shields.io/badge/Currículo_Lattes-174582?style=flat-square&logoColor=white" alt="Currículo Lattes">
-</a>
+  <a href="https://lattes.cnpq.br/4577377332856984">
+    <img src="https://img.shields.io/badge/Currículo_Lattes-174582?style=flat-square&logoColor=white" alt="Currículo Lattes">
+  </a>
 </p>
-
 
 ## Sobre mim
 
@@ -24,7 +23,7 @@ Profissional de tecnologia com atuação em Product Operations e sistemas de pag
 </p>
 
 <p align="justify">
-Minha experiência está concentrada na investigação de problemas em sistemas de pagamentos, análise de APIs, bancos de dados, observabilidade, regras de negócio e estabilidade de aplicações em produção.
+Minha experiência profissional está concentrada na investigação de problemas sistêmicos, análise de APIs e bancos de dados, observabilidade, regras de negócio e estabilidade de aplicações em produção.
 </p>
 
 <p align="justify">
@@ -35,46 +34,54 @@ Acredito na formação continuada e na construção de uma visão multidisciplin
 Atualmente, aprofundo meus conhecimentos em desenvolvimento backend, engenharia de software e arquitetura de sistemas.
 </p>
 
-## Áreas de atuação e interesse
+## Áreas de atuação
 
-- Backend Development
-- Payment Systems
 - Product Operations
-- Software Engineering
-- System Architecture
+- Payment Systems
+- System Analysis & Troubleshooting
+- Root Cause Analysis
 - Observability
 - Databases & Data Analysis
+
+## Áreas de interesse
+
+- Backend Development
+- Software Engineering
+- System Architecture
+- Distributed Systems
 - Artificial Intelligence
+- Computational Social Science
 
 ## Tecnologias e ferramentas
 
-### Linguagens e desenvolvimento
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-### Ferramentas e ambientes
+### Development & Version Control
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+### Databases & Data Analytics
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat-square&logo=googlebigquery&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=flat-square&logo=metabase&logoColor=white)
+
+### Observability & Monitoring
+
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
 ![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 
-### Atualmente estudando
+### Currently Learning
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 
 - Fundamentos de programação e desenvolvimento backend
-- Arquitetura de software e sistemas distribuídos
+- Engenharia e arquitetura de software
 - APIs REST e integração entre serviços
 - Modelagem e persistência de dados
 - Desenvolvimento assistido por inteligência artificial
@@ -93,18 +100,21 @@ Atualmente, aprofundo meus conhecimentos em desenvolvimento backend, engenharia 
 ### [TechDesk](https://github.com/crasrd/TechDesk)
 
 <p align="justify">
-Sistema de gerenciamento de chamados técnicos corporativos desenvolvido em Java, com foco na modernização de sistemas legados, programação orientada a objetos, modularização, regras de negócio e tratamento de exceções.
+Sistema de gerenciamento de chamados técnicos corporativos desenvolvido em Java, com foco na simulação da modernização de sistemas legados, aplicando conceitos de programação orientada a objetos, modularização, regras de negócio e tratamento de exceções.
 </p>
 
 **Tecnologias:** Java, POO, Git e GitHub.
 
-## Atividade no GitHub
+### [Sociólogos do Futuro](https://github.com/crasrd/site-simples-sociologia-digital)
 
-<p align="left">
-  <a href="https://github.com/crasrd?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositórios-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios">
-  </a>
-  <a href="https://github.com/crasrd">
-    <img src="https://img.shields.io/badge/Contribuições-238636?style=for-the-badge&logo=github&logoColor=white" alt="Contribuições">
-  </a>
+<p align="justify">
+Portal dedicado à reflexão sobre as relações entre sociologia, tecnologia e sociedade. Desenvolvido originalmente em 2021 e modernizado em 2026 com auxílio de inteligência artificial generativa, representa a integração entre minhas duas áreas de formação.
+</p>
+
+**Tecnologias:** HTML, CSS, JavaScript, Git e GitHub Pages.
+
+---
+
+<p align="center">
+  Tecnologia, negócios e sociedade sob uma perspectiva multidisciplinar.
 </p>
