@@ -5,10 +5,10 @@
 </p>
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/charles4souza/">
+  <a href="https://www.linkedin.com/in/crasrd/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="https://wa.me/5521XXXXXXXXX">
+  <a href="https://wa.me/5521996017137">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp">
   </a>
   <a href="https://busca-cv-lattes.cnpq.br/curriculo/4577377332856984">
